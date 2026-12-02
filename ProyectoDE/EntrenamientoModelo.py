@@ -9,34 +9,16 @@ from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_sc
 
 
 class EntrenamientoModelo:
-
-    def __init__(self,datos):
-        self.datos=datos
-
+    def __init__(self,datos=None,x=0,y=0):
         self.SEED = 42  # Semilla fija para garantizar reproducibilidad
-
-        self.X = datos.data.features
-        self.y = datos.data.targets
-
-        self.serie_y = self.y[self.y.columns.tolist()]
-
-        conteo = self.serie_y.value_counts()
-        proporcion = self.serie_y.value_counts(normalize=True) * 100
-        distribucion = pd.DataFrame(
-            {
-                "Calidad (Clase)": conteo.index,
-                "Frecuencia (n)": conteo.values,
-                "Porcentaje (%)": proporcion.values.round(2),
-            }
-        )
-
-        print(f"Total de muestras: {len(self.y)}")
-        print("\nDistribución de clases (Diagnosis):")
-        print(distribucion)
-
-
-
-
+        
+        if datos is None:
+            self.X = x
+            self.y = y
+        else:
+            self.datos=datos
+            self.X = datos.data.features
+            self.y = datos.data.targets
 
     def aplicar_preprocesamiento(self,X_train,X_test,pre):
     
@@ -116,7 +98,7 @@ class EntrenamientoModelo:
         # Lista para almacenar únicamente el F1 de cada uno de los 10 folds
         f1_scores = []
 
-        print(f"Ejecutando Validación Cruzada Estratificada (10-Fold) - {algoritmo}:\n")
+        # print(f"Ejecutando Validación Cruzada Estratificada (10-Fold) - {algoritmo}:\n")
 
         # -------------------------------------------------------------------------
         # 2. Ciclo explícito sobre cada partición (fold)
@@ -143,7 +125,7 @@ class EntrenamientoModelo:
             # G. Guardamos el F1 en la lista
             f1_scores.append(test_f1)
 
-            print(f"Fold: {fold} Test F1-Macro: {test_f1:.4f}")
+            # print(f"Fold: {fold} Test F1-Macro: {test_f1:.4f}")
 
         # -------------------------------------------------------------------------
         # 3. Retorno de la lista con los 10 valores de F1
