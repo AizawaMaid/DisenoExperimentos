@@ -1,4 +1,5 @@
 import pandas as pd
+import numpy as np
 from sklearn.model_selection import StratifiedKFold
 from sklearn.preprocessing import StandardScaler,RobustScaler,PowerTransformer
 from sklearn.svm import SVC
@@ -6,10 +7,11 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.naive_bayes import GaussianNB
 from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_score
+from sklearn.impute import SimpleImputer  # <--- Importante para rellenar los NaN
 
 
 class EntrenamientoModelo:
-    def __init__(self,datos=None,x=0,y=0):
+    def __init__(self,datos=None,x=None,y=None):
         self.SEED = 42  # Semilla fija para garantizar reproducibilidad
         
         if datos is None:
@@ -19,8 +21,29 @@ class EntrenamientoModelo:
             self.datos=datos
             self.X = datos.data.features
             self.y = datos.data.targets
+            #print(f"entre:{self.X}")
+
+            # --- CORRECCIÓN PARA MULTILABEL ---
+        # Verificamos si y está en formato multilabel-indicator y lo convertimos a multiclase/binario si es necesario
+        if isinstance(self.y, pd.DataFrame) and self.y.shape[1] > 1:
+            # Si tiene múltiples columnas, asumimos que es one-hot y obtenemos el índice de la columna activa
+            self.y = self.y.idxmax(axis=1)
+        elif isinstance(self.y, np.ndarray) and self.y.ndim > 1:
+            self.y = np.argmax(self.y, axis=1)
+            
+        # Asegurarnos de que sea una Serie o arreglo 1D plano
+        if isinstance(self.y, pd.DataFrame):
+            self.y = self.y.iloc[:, 0]
+
+
+            
 
     def aplicar_preprocesamiento(self,X_train,X_test,pre):
+
+        # 1. Imputación de valores NaN (usando la media del train para evitar data leakage)
+        imputer = SimpleImputer(strategy='mean')
+        X_train = imputer.fit_transform(X_train)
+        X_test = imputer.transform(X_test)
     
         if(pre=='Standar_scaler'):
             scaler = StandardScaler()

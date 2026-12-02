@@ -1,801 +1,801 @@
 Algoritmo,Preprocesamiento,Fold,F1_Macro,Dataset
-SVM,Sin_scaler,1,0.6723169666353765,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Sin_scaler,2,0.6769926678315398,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Sin_scaler,3,0.6855599632443578,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Sin_scaler,4,0.6769782311416639,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Sin_scaler,5,0.6792969826677692,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Sin_scaler,6,0.6894409937888198,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Sin_scaler,7,0.6575483503080797,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Sin_scaler,8,0.6721207609332679,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Sin_scaler,9,0.6594084234533673,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Sin_scaler,10,0.6643805632569677,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Robust_scaler,1,0.8875369043647968,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Robust_scaler,2,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Robust_scaler,3,0.9293356260437367,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Robust_scaler,4,0.9123809523809524,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Robust_scaler,5,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Robust_scaler,6,0.9262155388471178,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Robust_scaler,7,0.9079705505761844,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Robust_scaler,8,0.919560731647606,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Robust_scaler,9,0.9123809523809524,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Robust_scaler,10,0.8917479058076598,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Standar_scaler,1,0.9154359088768251,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Standar_scaler,2,0.9266873854490398,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Standar_scaler,3,0.9361111111111111,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Standar_scaler,4,0.9221053470396048,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Standar_scaler,5,0.9337633255378627,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Standar_scaler,6,0.9450155390867798,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Standar_scaler,7,0.9219420654408976,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Standar_scaler,8,0.9334912127633055,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Standar_scaler,9,0.9422919625249022,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Standar_scaler,10,0.9309779129321383,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Power_transformer,1,0.9362000790826415,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Power_transformer,2,0.9425433797482901,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Power_transformer,3,0.9545418610166811,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Power_transformer,4,0.951938146484171,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Power_transformer,5,0.9455524649346039,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Power_transformer,6,0.9566895772526127,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Power_transformer,7,0.9494919246970513,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Power_transformer,8,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Power_transformer,9,0.9587616543150849,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Power_transformer,10,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Sin_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Sin_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Sin_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Sin_scaler,4,0.9656701046315507,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Sin_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Sin_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Sin_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Sin_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Sin_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Sin_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Robust_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Robust_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Robust_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Robust_scaler,4,0.9656701046315507,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Robust_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Robust_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Robust_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Robust_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Robust_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Robust_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Standar_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Standar_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Standar_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Standar_scaler,4,0.9633436927245198,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Standar_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Standar_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Standar_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Standar_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Standar_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Standar_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Power_transformer,1,0.9429785718173138,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Power_transformer,2,0.9588461003200859,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Power_transformer,3,0.9611716046256437,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Power_transformer,4,0.9634187558400764,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Power_transformer,5,0.9476732396595299,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Power_transformer,6,0.9588461003200859,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Power_transformer,7,0.9472516515019319,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Power_transformer,8,0.9587616543150849,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Power_transformer,9,0.9425433797482901,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-RF,Power_transformer,10,0.9472516515019319,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Sin_scaler,1,0.8233340430061742,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Sin_scaler,2,0.8188452213191371,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Sin_scaler,3,0.8038992781219803,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Sin_scaler,4,0.8210761991499697,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Sin_scaler,5,0.8168060533651931,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Sin_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Sin_scaler,7,0.8442915647601203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Sin_scaler,8,0.8247619047619048,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Sin_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Sin_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Robust_scaler,1,0.8210945782220203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Robust_scaler,2,0.8187420183346863,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Robust_scaler,3,0.7953387985384047,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Robust_scaler,4,0.8167122040072861,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Robust_scaler,5,0.8146699845953311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Robust_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Robust_scaler,7,0.8312682510873242,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Robust_scaler,8,0.8225029654295228,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Robust_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Robust_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Standar_scaler,1,0.8210945782220203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Standar_scaler,2,0.8187420183346863,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Standar_scaler,3,0.7953387985384047,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Standar_scaler,4,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Standar_scaler,5,0.8146699845953311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Standar_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Standar_scaler,7,0.8312682510873242,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Standar_scaler,8,0.8225029654295228,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Standar_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Standar_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Power_transformer,1,0.8696598091787786,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Power_transformer,2,0.8819707686423733,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Power_transformer,3,0.8651732902810412,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Power_transformer,4,0.8101148705393364,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Power_transformer,5,0.885130332891527,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Power_transformer,6,0.8694432819091875,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Power_transformer,7,0.8910263538307572,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Power_transformer,8,0.8808427354363344,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Power_transformer,9,0.903217125382263,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-GAUSS,Power_transformer,10,0.8494387647047499,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Sin_scaler,1,0.7932602985457109,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Sin_scaler,2,0.795045446444484,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Sin_scaler,3,0.8100743187448389,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Sin_scaler,4,0.815360829340086,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Sin_scaler,5,0.8215819991260758,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Sin_scaler,6,0.7940964940074737,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Sin_scaler,7,0.7755883136935386,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Sin_scaler,8,0.8197492163009404,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Sin_scaler,9,0.7888189559422436,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Sin_scaler,10,0.7822098597384151,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Robust_scaler,1,0.8812750108958358,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Robust_scaler,2,0.9083592318112996,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Robust_scaler,3,0.9011746131670588,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Robust_scaler,4,0.9013835223731772,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Robust_scaler,5,0.9045379081350304,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Robust_scaler,6,0.9035754926034617,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Robust_scaler,7,0.8967967094603015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Robust_scaler,8,0.8974226829667145,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Robust_scaler,9,0.9109230929647119,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Robust_scaler,10,0.900742175542832,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Standar_scaler,1,0.8912607618822974,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Standar_scaler,2,0.9061649526595719,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Standar_scaler,3,0.9043545416740926,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Standar_scaler,4,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Standar_scaler,5,0.9271272698469277,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Standar_scaler,6,0.8972189534208214,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Standar_scaler,7,0.8967967094603015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Standar_scaler,8,0.9263764404609475,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Standar_scaler,9,0.9015876332771119,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Standar_scaler,10,0.8895646606914213,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Power_transformer,1,0.9178057767740402,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Power_transformer,2,0.9449002814876923,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Power_transformer,3,0.9362363611160617,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Power_transformer,4,0.9358514622679098,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Power_transformer,5,0.9228659919906887,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Power_transformer,6,0.9427835077192511,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Power_transformer,7,0.9311253518596154,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Power_transformer,8,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Power_transformer,9,0.9471399093684267,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-KNN,Power_transformer,10,0.9219420654408976,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2060>
-SVM,Sin_scaler,1,0.6723169666353765,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Sin_scaler,2,0.6769926678315398,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Sin_scaler,3,0.6855599632443578,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Sin_scaler,4,0.6769782311416639,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Sin_scaler,5,0.6792969826677692,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Sin_scaler,6,0.6894409937888198,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Sin_scaler,7,0.6575483503080797,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Sin_scaler,8,0.6721207609332679,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Sin_scaler,9,0.6594084234533673,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Sin_scaler,10,0.6643805632569677,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Robust_scaler,1,0.8875369043647968,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Robust_scaler,2,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Robust_scaler,3,0.9293356260437367,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Robust_scaler,4,0.9123809523809524,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Robust_scaler,5,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Robust_scaler,6,0.9262155388471178,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Robust_scaler,7,0.9079705505761844,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Robust_scaler,8,0.919560731647606,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Robust_scaler,9,0.9123809523809524,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Robust_scaler,10,0.8917479058076598,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Standar_scaler,1,0.9154359088768251,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Standar_scaler,2,0.9266873854490398,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Standar_scaler,3,0.9361111111111111,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Standar_scaler,4,0.9221053470396048,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Standar_scaler,5,0.9337633255378627,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Standar_scaler,6,0.9450155390867798,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Standar_scaler,7,0.9219420654408976,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Standar_scaler,8,0.9334912127633055,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Standar_scaler,9,0.9422919625249022,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Standar_scaler,10,0.9309779129321383,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Power_transformer,1,0.9362000790826415,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Power_transformer,2,0.9425433797482901,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Power_transformer,3,0.9545418610166811,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Power_transformer,4,0.951938146484171,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Power_transformer,5,0.9455524649346039,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Power_transformer,6,0.9566895772526127,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Power_transformer,7,0.9494919246970513,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Power_transformer,8,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Power_transformer,9,0.9587616543150849,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Power_transformer,10,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Sin_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Sin_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Sin_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Sin_scaler,4,0.9656701046315507,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Sin_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Sin_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Sin_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Sin_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Sin_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Sin_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Robust_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Robust_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Robust_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Robust_scaler,4,0.9656701046315507,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Robust_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Robust_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Robust_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Robust_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Robust_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Robust_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Standar_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Standar_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Standar_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Standar_scaler,4,0.9633436927245198,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Standar_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Standar_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Standar_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Standar_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Standar_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Standar_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Power_transformer,1,0.9429785718173138,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Power_transformer,2,0.9588461003200859,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Power_transformer,3,0.9611716046256437,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Power_transformer,4,0.9634187558400764,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Power_transformer,5,0.9476732396595299,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Power_transformer,6,0.9588461003200859,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Power_transformer,7,0.9472516515019319,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Power_transformer,8,0.9587616543150849,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Power_transformer,9,0.9425433797482901,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-RF,Power_transformer,10,0.9472516515019319,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Sin_scaler,1,0.8233340430061742,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Sin_scaler,2,0.8188452213191371,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Sin_scaler,3,0.8038992781219803,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Sin_scaler,4,0.8210761991499697,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Sin_scaler,5,0.8168060533651931,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Sin_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Sin_scaler,7,0.8442915647601203,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Sin_scaler,8,0.8247619047619048,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Sin_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Sin_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Robust_scaler,1,0.8210945782220203,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Robust_scaler,2,0.8187420183346863,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Robust_scaler,3,0.7953387985384047,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Robust_scaler,4,0.8167122040072861,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Robust_scaler,5,0.8146699845953311,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Robust_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Robust_scaler,7,0.8312682510873242,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Robust_scaler,8,0.8225029654295228,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Robust_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Robust_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Standar_scaler,1,0.8210945782220203,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Standar_scaler,2,0.8187420183346863,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Standar_scaler,3,0.7953387985384047,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Standar_scaler,4,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Standar_scaler,5,0.8146699845953311,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Standar_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Standar_scaler,7,0.8312682510873242,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Standar_scaler,8,0.8225029654295228,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Standar_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Standar_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Power_transformer,1,0.8696598091787786,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Power_transformer,2,0.8819707686423733,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Power_transformer,3,0.8651732902810412,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Power_transformer,4,0.8101148705393364,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Power_transformer,5,0.885130332891527,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Power_transformer,6,0.8694432819091875,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Power_transformer,7,0.8910263538307572,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Power_transformer,8,0.8808427354363344,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Power_transformer,9,0.903217125382263,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-GAUSS,Power_transformer,10,0.8494387647047499,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Sin_scaler,1,0.7932602985457109,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Sin_scaler,2,0.795045446444484,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Sin_scaler,3,0.8100743187448389,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Sin_scaler,4,0.815360829340086,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Sin_scaler,5,0.8215819991260758,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Sin_scaler,6,0.7940964940074737,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Sin_scaler,7,0.7755883136935386,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Sin_scaler,8,0.8197492163009404,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Sin_scaler,9,0.7888189559422436,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Sin_scaler,10,0.7822098597384151,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Robust_scaler,1,0.8812750108958358,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Robust_scaler,2,0.9083592318112996,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Robust_scaler,3,0.9011746131670588,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Robust_scaler,4,0.9013835223731772,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Robust_scaler,5,0.9045379081350304,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Robust_scaler,6,0.9035754926034617,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Robust_scaler,7,0.8967967094603015,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Robust_scaler,8,0.8974226829667145,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Robust_scaler,9,0.9109230929647119,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Robust_scaler,10,0.900742175542832,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Standar_scaler,1,0.8912607618822974,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Standar_scaler,2,0.9061649526595719,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Standar_scaler,3,0.9043545416740926,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Standar_scaler,4,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Standar_scaler,5,0.9271272698469277,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Standar_scaler,6,0.8972189534208214,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Standar_scaler,7,0.8967967094603015,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Standar_scaler,8,0.9263764404609475,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Standar_scaler,9,0.9015876332771119,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Standar_scaler,10,0.8895646606914213,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Power_transformer,1,0.9178057767740402,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Power_transformer,2,0.9449002814876923,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Power_transformer,3,0.9362363611160617,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Power_transformer,4,0.9358514622679098,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Power_transformer,5,0.9228659919906887,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Power_transformer,6,0.9427835077192511,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Power_transformer,7,0.9311253518596154,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Power_transformer,8,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Power_transformer,9,0.9471399093684267,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-KNN,Power_transformer,10,0.9219420654408976,<EntrenamientoModelo.EntrenamientoModelo object at 0x160de5970>
-SVM,Sin_scaler,1,0.6723169666353765,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Sin_scaler,2,0.6769926678315398,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Sin_scaler,3,0.6855599632443578,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Sin_scaler,4,0.6769782311416639,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Sin_scaler,5,0.6792969826677692,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Sin_scaler,6,0.6894409937888198,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Sin_scaler,7,0.6575483503080797,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Sin_scaler,8,0.6721207609332679,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Sin_scaler,9,0.6594084234533673,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Sin_scaler,10,0.6643805632569677,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Robust_scaler,1,0.8875369043647968,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Robust_scaler,2,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Robust_scaler,3,0.9293356260437367,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Robust_scaler,4,0.9123809523809524,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Robust_scaler,5,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Robust_scaler,6,0.9262155388471178,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Robust_scaler,7,0.9079705505761844,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Robust_scaler,8,0.919560731647606,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Robust_scaler,9,0.9123809523809524,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Robust_scaler,10,0.8917479058076598,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Standar_scaler,1,0.9154359088768251,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Standar_scaler,2,0.9266873854490398,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Standar_scaler,3,0.9361111111111111,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Standar_scaler,4,0.9221053470396048,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Standar_scaler,5,0.9337633255378627,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Standar_scaler,6,0.9450155390867798,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Standar_scaler,7,0.9219420654408976,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Standar_scaler,8,0.9334912127633055,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Standar_scaler,9,0.9422919625249022,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Standar_scaler,10,0.9309779129321383,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Power_transformer,1,0.9362000790826415,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Power_transformer,2,0.9425433797482901,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Power_transformer,3,0.9545418610166811,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Power_transformer,4,0.951938146484171,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Power_transformer,5,0.9455524649346039,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Power_transformer,6,0.9566895772526127,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Power_transformer,7,0.9494919246970513,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Power_transformer,8,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Power_transformer,9,0.9587616543150849,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Power_transformer,10,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Sin_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Sin_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Sin_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Sin_scaler,4,0.9656701046315507,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Sin_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Sin_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Sin_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Sin_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Sin_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Sin_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Robust_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Robust_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Robust_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Robust_scaler,4,0.9656701046315507,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Robust_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Robust_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Robust_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Robust_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Robust_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Robust_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Standar_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Standar_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Standar_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Standar_scaler,4,0.9633436927245198,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Standar_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Standar_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Standar_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Standar_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Standar_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Standar_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Power_transformer,1,0.9429785718173138,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Power_transformer,2,0.9588461003200859,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Power_transformer,3,0.9611716046256437,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Power_transformer,4,0.9634187558400764,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Power_transformer,5,0.9476732396595299,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Power_transformer,6,0.9588461003200859,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Power_transformer,7,0.9472516515019319,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Power_transformer,8,0.9587616543150849,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Power_transformer,9,0.9425433797482901,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-RF,Power_transformer,10,0.9472516515019319,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Sin_scaler,1,0.8233340430061742,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Sin_scaler,2,0.8188452213191371,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Sin_scaler,3,0.8038992781219803,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Sin_scaler,4,0.8210761991499697,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Sin_scaler,5,0.8168060533651931,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Sin_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Sin_scaler,7,0.8442915647601203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Sin_scaler,8,0.8247619047619048,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Sin_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Sin_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Robust_scaler,1,0.8210945782220203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Robust_scaler,2,0.8187420183346863,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Robust_scaler,3,0.7953387985384047,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Robust_scaler,4,0.8167122040072861,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Robust_scaler,5,0.8146699845953311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Robust_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Robust_scaler,7,0.8312682510873242,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Robust_scaler,8,0.8225029654295228,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Robust_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Robust_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Standar_scaler,1,0.8210945782220203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Standar_scaler,2,0.8187420183346863,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Standar_scaler,3,0.7953387985384047,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Standar_scaler,4,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Standar_scaler,5,0.8146699845953311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Standar_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Standar_scaler,7,0.8312682510873242,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Standar_scaler,8,0.8225029654295228,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Standar_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Standar_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Power_transformer,1,0.8696598091787786,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Power_transformer,2,0.8819707686423733,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Power_transformer,3,0.8651732902810412,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Power_transformer,4,0.8101148705393364,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Power_transformer,5,0.885130332891527,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Power_transformer,6,0.8694432819091875,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Power_transformer,7,0.8910263538307572,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Power_transformer,8,0.8808427354363344,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Power_transformer,9,0.903217125382263,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-GAUSS,Power_transformer,10,0.8494387647047499,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Sin_scaler,1,0.7932602985457109,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Sin_scaler,2,0.795045446444484,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Sin_scaler,3,0.8100743187448389,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Sin_scaler,4,0.815360829340086,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Sin_scaler,5,0.8215819991260758,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Sin_scaler,6,0.7940964940074737,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Sin_scaler,7,0.7755883136935386,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Sin_scaler,8,0.8197492163009404,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Sin_scaler,9,0.7888189559422436,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Sin_scaler,10,0.7822098597384151,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Robust_scaler,1,0.8812750108958358,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Robust_scaler,2,0.9083592318112996,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Robust_scaler,3,0.9011746131670588,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Robust_scaler,4,0.9013835223731772,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Robust_scaler,5,0.9045379081350304,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Robust_scaler,6,0.9035754926034617,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Robust_scaler,7,0.8967967094603015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Robust_scaler,8,0.8974226829667145,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Robust_scaler,9,0.9109230929647119,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Robust_scaler,10,0.900742175542832,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Standar_scaler,1,0.8912607618822974,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Standar_scaler,2,0.9061649526595719,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Standar_scaler,3,0.9043545416740926,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Standar_scaler,4,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Standar_scaler,5,0.9271272698469277,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Standar_scaler,6,0.8972189534208214,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Standar_scaler,7,0.8967967094603015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Standar_scaler,8,0.9263764404609475,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Standar_scaler,9,0.9015876332771119,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Standar_scaler,10,0.8895646606914213,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Power_transformer,1,0.9178057767740402,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Power_transformer,2,0.9449002814876923,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Power_transformer,3,0.9362363611160617,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Power_transformer,4,0.9358514622679098,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Power_transformer,5,0.9228659919906887,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Power_transformer,6,0.9427835077192511,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Power_transformer,7,0.9311253518596154,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Power_transformer,8,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Power_transformer,9,0.9471399093684267,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-KNN,Power_transformer,10,0.9219420654408976,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2300>
-SVM,Sin_scaler,1,0.6723169666353765,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Sin_scaler,2,0.6769926678315398,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Sin_scaler,3,0.6855599632443578,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Sin_scaler,4,0.6769782311416639,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Sin_scaler,5,0.6792969826677692,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Sin_scaler,6,0.6894409937888198,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Sin_scaler,7,0.6575483503080797,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Sin_scaler,8,0.6721207609332679,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Sin_scaler,9,0.6594084234533673,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Sin_scaler,10,0.6643805632569677,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Robust_scaler,1,0.8875369043647968,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Robust_scaler,2,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Robust_scaler,3,0.9293356260437367,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Robust_scaler,4,0.9123809523809524,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Robust_scaler,5,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Robust_scaler,6,0.9262155388471178,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Robust_scaler,7,0.9079705505761844,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Robust_scaler,8,0.919560731647606,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Robust_scaler,9,0.9123809523809524,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Robust_scaler,10,0.8917479058076598,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Standar_scaler,1,0.9154359088768251,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Standar_scaler,2,0.9266873854490398,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Standar_scaler,3,0.9361111111111111,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Standar_scaler,4,0.9221053470396048,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Standar_scaler,5,0.9337633255378627,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Standar_scaler,6,0.9450155390867798,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Standar_scaler,7,0.9219420654408976,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Standar_scaler,8,0.9334912127633055,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Standar_scaler,9,0.9422919625249022,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Standar_scaler,10,0.9309779129321383,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Power_transformer,1,0.9362000790826415,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Power_transformer,2,0.9425433797482901,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Power_transformer,3,0.9545418610166811,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Power_transformer,4,0.951938146484171,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Power_transformer,5,0.9455524649346039,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Power_transformer,6,0.9566895772526127,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Power_transformer,7,0.9494919246970513,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Power_transformer,8,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Power_transformer,9,0.9587616543150849,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Power_transformer,10,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Sin_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Sin_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Sin_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Sin_scaler,4,0.9656701046315507,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Sin_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Sin_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Sin_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Sin_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Sin_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Sin_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Robust_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Robust_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Robust_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Robust_scaler,4,0.9656701046315507,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Robust_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Robust_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Robust_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Robust_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Robust_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Robust_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Standar_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Standar_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Standar_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Standar_scaler,4,0.9633436927245198,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Standar_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Standar_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Standar_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Standar_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Standar_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Standar_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Power_transformer,1,0.9429785718173138,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Power_transformer,2,0.9588461003200859,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Power_transformer,3,0.9611716046256437,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Power_transformer,4,0.9634187558400764,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Power_transformer,5,0.9476732396595299,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Power_transformer,6,0.9588461003200859,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Power_transformer,7,0.9472516515019319,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Power_transformer,8,0.9587616543150849,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Power_transformer,9,0.9425433797482901,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-RF,Power_transformer,10,0.9472516515019319,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Sin_scaler,1,0.8233340430061742,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Sin_scaler,2,0.8188452213191371,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Sin_scaler,3,0.8038992781219803,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Sin_scaler,4,0.8210761991499697,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Sin_scaler,5,0.8168060533651931,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Sin_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Sin_scaler,7,0.8442915647601203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Sin_scaler,8,0.8247619047619048,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Sin_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Sin_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Robust_scaler,1,0.8210945782220203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Robust_scaler,2,0.8187420183346863,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Robust_scaler,3,0.7953387985384047,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Robust_scaler,4,0.8167122040072861,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Robust_scaler,5,0.8146699845953311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Robust_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Robust_scaler,7,0.8312682510873242,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Robust_scaler,8,0.8225029654295228,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Robust_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Robust_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Standar_scaler,1,0.8210945782220203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Standar_scaler,2,0.8187420183346863,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Standar_scaler,3,0.7953387985384047,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Standar_scaler,4,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Standar_scaler,5,0.8146699845953311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Standar_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Standar_scaler,7,0.8312682510873242,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Standar_scaler,8,0.8225029654295228,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Standar_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Standar_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Power_transformer,1,0.8696598091787786,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Power_transformer,2,0.8819707686423733,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Power_transformer,3,0.8651732902810412,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Power_transformer,4,0.8101148705393364,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Power_transformer,5,0.885130332891527,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Power_transformer,6,0.8694432819091875,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Power_transformer,7,0.8910263538307572,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Power_transformer,8,0.8808427354363344,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Power_transformer,9,0.903217125382263,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-GAUSS,Power_transformer,10,0.8494387647047499,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Sin_scaler,1,0.7932602985457109,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Sin_scaler,2,0.795045446444484,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Sin_scaler,3,0.8100743187448389,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Sin_scaler,4,0.815360829340086,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Sin_scaler,5,0.8215819991260758,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Sin_scaler,6,0.7940964940074737,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Sin_scaler,7,0.7755883136935386,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Sin_scaler,8,0.8197492163009404,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Sin_scaler,9,0.7888189559422436,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Sin_scaler,10,0.7822098597384151,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Robust_scaler,1,0.8812750108958358,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Robust_scaler,2,0.9083592318112996,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Robust_scaler,3,0.9011746131670588,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Robust_scaler,4,0.9013835223731772,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Robust_scaler,5,0.9045379081350304,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Robust_scaler,6,0.9035754926034617,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Robust_scaler,7,0.8967967094603015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Robust_scaler,8,0.8974226829667145,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Robust_scaler,9,0.9109230929647119,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Robust_scaler,10,0.900742175542832,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Standar_scaler,1,0.8912607618822974,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Standar_scaler,2,0.9061649526595719,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Standar_scaler,3,0.9043545416740926,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Standar_scaler,4,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Standar_scaler,5,0.9271272698469277,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Standar_scaler,6,0.8972189534208214,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Standar_scaler,7,0.8967967094603015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Standar_scaler,8,0.9263764404609475,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Standar_scaler,9,0.9015876332771119,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Standar_scaler,10,0.8895646606914213,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Power_transformer,1,0.9178057767740402,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Power_transformer,2,0.9449002814876923,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Power_transformer,3,0.9362363611160617,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Power_transformer,4,0.9358514622679098,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Power_transformer,5,0.9228659919906887,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Power_transformer,6,0.9427835077192511,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Power_transformer,7,0.9311253518596154,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Power_transformer,8,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Power_transformer,9,0.9471399093684267,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-KNN,Power_transformer,10,0.9219420654408976,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb2330>
-SVM,Sin_scaler,1,0.6723169666353765,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Sin_scaler,2,0.6769926678315398,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Sin_scaler,3,0.6855599632443578,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Sin_scaler,4,0.6769782311416639,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Sin_scaler,5,0.6792969826677692,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Sin_scaler,6,0.6894409937888198,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Sin_scaler,7,0.6575483503080797,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Sin_scaler,8,0.6721207609332679,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Sin_scaler,9,0.6594084234533673,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Sin_scaler,10,0.6643805632569677,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Robust_scaler,1,0.8875369043647968,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Robust_scaler,2,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Robust_scaler,3,0.9293356260437367,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Robust_scaler,4,0.9123809523809524,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Robust_scaler,5,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Robust_scaler,6,0.9262155388471178,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Robust_scaler,7,0.9079705505761844,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Robust_scaler,8,0.919560731647606,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Robust_scaler,9,0.9123809523809524,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Robust_scaler,10,0.8917479058076598,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Standar_scaler,1,0.9154359088768251,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Standar_scaler,2,0.9266873854490398,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Standar_scaler,3,0.9361111111111111,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Standar_scaler,4,0.9221053470396048,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Standar_scaler,5,0.9337633255378627,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Standar_scaler,6,0.9450155390867798,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Standar_scaler,7,0.9219420654408976,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Standar_scaler,8,0.9334912127633055,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Standar_scaler,9,0.9422919625249022,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Standar_scaler,10,0.9309779129321383,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Power_transformer,1,0.9362000790826415,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Power_transformer,2,0.9425433797482901,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Power_transformer,3,0.9545418610166811,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Power_transformer,4,0.951938146484171,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Power_transformer,5,0.9455524649346039,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Power_transformer,6,0.9566895772526127,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Power_transformer,7,0.9494919246970513,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Power_transformer,8,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Power_transformer,9,0.9587616543150849,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-SVM,Power_transformer,10,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Sin_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Sin_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Sin_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Sin_scaler,4,0.9656701046315507,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Sin_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Sin_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Sin_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Sin_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Sin_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Sin_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Robust_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Robust_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Robust_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Robust_scaler,4,0.9656701046315507,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Robust_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Robust_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Robust_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Robust_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Robust_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Robust_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Standar_scaler,1,0.9498714907077896,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Standar_scaler,2,0.9542734448000953,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Standar_scaler,3,0.9589285714285714,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Standar_scaler,4,0.9633436927245198,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Standar_scaler,5,0.9431230865864455,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Standar_scaler,6,0.9566035581110135,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Standar_scaler,7,0.9544545436543298,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Standar_scaler,8,0.9541796159056498,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Standar_scaler,9,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Standar_scaler,10,0.9493838028169015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Power_transformer,1,0.9429785718173138,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Power_transformer,2,0.9588461003200859,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Power_transformer,3,0.9611716046256437,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Power_transformer,4,0.9634187558400764,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Power_transformer,5,0.9476732396595299,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Power_transformer,6,0.9588461003200859,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Power_transformer,7,0.9472516515019319,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Power_transformer,8,0.9587616543150849,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Power_transformer,9,0.9425433797482901,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-RF,Power_transformer,10,0.9472516515019319,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Sin_scaler,1,0.8233340430061742,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Sin_scaler,2,0.8188452213191371,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Sin_scaler,3,0.8038992781219803,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Sin_scaler,4,0.8210761991499697,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Sin_scaler,5,0.8168060533651931,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Sin_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Sin_scaler,7,0.8442915647601203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Sin_scaler,8,0.8247619047619048,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Sin_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Sin_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Robust_scaler,1,0.8210945782220203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Robust_scaler,2,0.8187420183346863,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Robust_scaler,3,0.7953387985384047,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Robust_scaler,4,0.8167122040072861,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Robust_scaler,5,0.8146699845953311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Robust_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Robust_scaler,7,0.8312682510873242,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Robust_scaler,8,0.8225029654295228,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Robust_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Robust_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Standar_scaler,1,0.8210945782220203,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Standar_scaler,2,0.8187420183346863,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Standar_scaler,3,0.7953387985384047,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Standar_scaler,4,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Standar_scaler,5,0.8146699845953311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Standar_scaler,6,0.7888420385119563,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Standar_scaler,7,0.8312682510873242,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Standar_scaler,8,0.8225029654295228,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Standar_scaler,9,0.8402709400611708,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Standar_scaler,10,0.8124442927310311,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Power_transformer,1,0.8696598091787786,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Power_transformer,2,0.8819707686423733,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Power_transformer,3,0.8651732902810412,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Power_transformer,4,0.8101148705393364,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Power_transformer,5,0.885130332891527,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Power_transformer,6,0.8694432819091875,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Power_transformer,7,0.8910263538307572,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Power_transformer,8,0.8808427354363344,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Power_transformer,9,0.903217125382263,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-GAUSS,Power_transformer,10,0.8494387647047499,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Sin_scaler,1,0.7932602985457109,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Sin_scaler,2,0.795045446444484,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Sin_scaler,3,0.8100743187448389,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Sin_scaler,4,0.815360829340086,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Sin_scaler,5,0.8215819991260758,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Sin_scaler,6,0.7940964940074737,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Sin_scaler,7,0.7755883136935386,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Sin_scaler,8,0.8197492163009404,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Sin_scaler,9,0.7888189559422436,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Sin_scaler,10,0.7822098597384151,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Robust_scaler,1,0.8812750108958358,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Robust_scaler,2,0.9083592318112996,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Robust_scaler,3,0.9011746131670588,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Robust_scaler,4,0.9013835223731772,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Robust_scaler,5,0.9045379081350304,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Robust_scaler,6,0.9035754926034617,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Robust_scaler,7,0.8967967094603015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Robust_scaler,8,0.8974226829667145,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Robust_scaler,9,0.9109230929647119,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Robust_scaler,10,0.900742175542832,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Standar_scaler,1,0.8912607618822974,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Standar_scaler,2,0.9061649526595719,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Standar_scaler,3,0.9043545416740926,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Standar_scaler,4,0.9110996585711525,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Standar_scaler,5,0.9271272698469277,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Standar_scaler,6,0.8972189534208214,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Standar_scaler,7,0.8967967094603015,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Standar_scaler,8,0.9263764404609475,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Standar_scaler,9,0.9015876332771119,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Standar_scaler,10,0.8895646606914213,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Power_transformer,1,0.9178057767740402,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Power_transformer,2,0.9449002814876923,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Power_transformer,3,0.9362363611160617,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Power_transformer,4,0.9358514622679098,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Power_transformer,5,0.9228659919906887,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Power_transformer,6,0.9427835077192511,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Power_transformer,7,0.9311253518596154,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Power_transformer,8,0.9403086382783334,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Power_transformer,9,0.9471399093684267,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
-KNN,Power_transformer,10,0.9219420654408976,<EntrenamientoModelo.EntrenamientoModelo object at 0x162bb22d0>
+SVM,Sin_scaler,1,0.6723169666353765,spam_base
+SVM,Sin_scaler,2,0.6769926678315398,spam_base
+SVM,Sin_scaler,3,0.6855599632443578,spam_base
+SVM,Sin_scaler,4,0.6769782311416639,spam_base
+SVM,Sin_scaler,5,0.6792969826677692,spam_base
+SVM,Sin_scaler,6,0.6894409937888198,spam_base
+SVM,Sin_scaler,7,0.6575483503080797,spam_base
+SVM,Sin_scaler,8,0.6721207609332679,spam_base
+SVM,Sin_scaler,9,0.6594084234533673,spam_base
+SVM,Sin_scaler,10,0.6643805632569677,spam_base
+SVM,Robust_scaler,1,0.8875369043647968,spam_base
+SVM,Robust_scaler,2,0.9110996585711525,spam_base
+SVM,Robust_scaler,3,0.9293356260437367,spam_base
+SVM,Robust_scaler,4,0.9123809523809524,spam_base
+SVM,Robust_scaler,5,0.9110996585711525,spam_base
+SVM,Robust_scaler,6,0.9262155388471178,spam_base
+SVM,Robust_scaler,7,0.9079705505761844,spam_base
+SVM,Robust_scaler,8,0.919560731647606,spam_base
+SVM,Robust_scaler,9,0.9123809523809524,spam_base
+SVM,Robust_scaler,10,0.8917479058076598,spam_base
+SVM,Standar_scaler,1,0.9154359088768251,spam_base
+SVM,Standar_scaler,2,0.9266873854490398,spam_base
+SVM,Standar_scaler,3,0.9361111111111111,spam_base
+SVM,Standar_scaler,4,0.9221053470396048,spam_base
+SVM,Standar_scaler,5,0.9337633255378627,spam_base
+SVM,Standar_scaler,6,0.9450155390867798,spam_base
+SVM,Standar_scaler,7,0.9219420654408976,spam_base
+SVM,Standar_scaler,8,0.9334912127633055,spam_base
+SVM,Standar_scaler,9,0.9422919625249022,spam_base
+SVM,Standar_scaler,10,0.9309779129321383,spam_base
+SVM,Power_transformer,1,0.9362000790826415,spam_base
+SVM,Power_transformer,2,0.9425433797482901,spam_base
+SVM,Power_transformer,3,0.9545418610166811,spam_base
+SVM,Power_transformer,4,0.951938146484171,spam_base
+SVM,Power_transformer,5,0.9455524649346039,spam_base
+SVM,Power_transformer,6,0.9566895772526127,spam_base
+SVM,Power_transformer,7,0.9494919246970513,spam_base
+SVM,Power_transformer,8,0.9542734448000953,spam_base
+SVM,Power_transformer,9,0.9587616543150849,spam_base
+SVM,Power_transformer,10,0.9403086382783334,spam_base
+RF,Sin_scaler,1,0.9498714907077896,spam_base
+RF,Sin_scaler,2,0.9542734448000953,spam_base
+RF,Sin_scaler,3,0.9589285714285714,spam_base
+RF,Sin_scaler,4,0.9656701046315507,spam_base
+RF,Sin_scaler,5,0.9431230865864455,spam_base
+RF,Sin_scaler,6,0.9542734448000953,spam_base
+RF,Sin_scaler,7,0.9566895772526127,spam_base
+RF,Sin_scaler,8,0.9541796159056498,spam_base
+RF,Sin_scaler,9,0.9379468501281532,spam_base
+RF,Sin_scaler,10,0.9493838028169015,spam_base
+RF,Robust_scaler,1,0.9498714907077896,spam_base
+RF,Robust_scaler,2,0.9542734448000953,spam_base
+RF,Robust_scaler,3,0.9589285714285714,spam_base
+RF,Robust_scaler,4,0.9656701046315507,spam_base
+RF,Robust_scaler,5,0.9431230865864455,spam_base
+RF,Robust_scaler,6,0.9542734448000953,spam_base
+RF,Robust_scaler,7,0.9566895772526127,spam_base
+RF,Robust_scaler,8,0.9541796159056498,spam_base
+RF,Robust_scaler,9,0.9379468501281532,spam_base
+RF,Robust_scaler,10,0.9493838028169015,spam_base
+RF,Standar_scaler,1,0.9498714907077896,spam_base
+RF,Standar_scaler,2,0.9542734448000953,spam_base
+RF,Standar_scaler,3,0.9589285714285714,spam_base
+RF,Standar_scaler,4,0.9633436927245198,spam_base
+RF,Standar_scaler,5,0.9431230865864455,spam_base
+RF,Standar_scaler,6,0.9542734448000953,spam_base
+RF,Standar_scaler,7,0.9566895772526127,spam_base
+RF,Standar_scaler,8,0.9541796159056498,spam_base
+RF,Standar_scaler,9,0.9379468501281532,spam_base
+RF,Standar_scaler,10,0.9493838028169015,spam_base
+RF,Power_transformer,1,0.9453143534994068,spam_base
+RF,Power_transformer,2,0.9588461003200859,spam_base
+RF,Power_transformer,3,0.9611716046256437,spam_base
+RF,Power_transformer,4,0.9634187558400764,spam_base
+RF,Power_transformer,5,0.9454502332200174,spam_base
+RF,Power_transformer,6,0.9588461003200859,spam_base
+RF,Power_transformer,7,0.9450155390867798,spam_base
+RF,Power_transformer,8,0.9587616543150849,spam_base
+RF,Power_transformer,9,0.9425433797482901,spam_base
+RF,Power_transformer,10,0.9472516515019319,spam_base
+GAUSS,Sin_scaler,1,0.8233340430061742,spam_base
+GAUSS,Sin_scaler,2,0.8188452213191371,spam_base
+GAUSS,Sin_scaler,3,0.8038992781219803,spam_base
+GAUSS,Sin_scaler,4,0.8210761991499697,spam_base
+GAUSS,Sin_scaler,5,0.8168060533651931,spam_base
+GAUSS,Sin_scaler,6,0.7888420385119563,spam_base
+GAUSS,Sin_scaler,7,0.8442915647601203,spam_base
+GAUSS,Sin_scaler,8,0.8247619047619048,spam_base
+GAUSS,Sin_scaler,9,0.8402709400611708,spam_base
+GAUSS,Sin_scaler,10,0.8124442927310311,spam_base
+GAUSS,Robust_scaler,1,0.8210945782220203,spam_base
+GAUSS,Robust_scaler,2,0.8187420183346863,spam_base
+GAUSS,Robust_scaler,3,0.7953387985384047,spam_base
+GAUSS,Robust_scaler,4,0.8167122040072861,spam_base
+GAUSS,Robust_scaler,5,0.8146699845953311,spam_base
+GAUSS,Robust_scaler,6,0.7888420385119563,spam_base
+GAUSS,Robust_scaler,7,0.8312682510873242,spam_base
+GAUSS,Robust_scaler,8,0.8225029654295228,spam_base
+GAUSS,Robust_scaler,9,0.8402709400611708,spam_base
+GAUSS,Robust_scaler,10,0.8124442927310311,spam_base
+GAUSS,Standar_scaler,1,0.8210945782220203,spam_base
+GAUSS,Standar_scaler,2,0.8187420183346863,spam_base
+GAUSS,Standar_scaler,3,0.7953387985384047,spam_base
+GAUSS,Standar_scaler,4,0.8124442927310311,spam_base
+GAUSS,Standar_scaler,5,0.8146699845953311,spam_base
+GAUSS,Standar_scaler,6,0.7888420385119563,spam_base
+GAUSS,Standar_scaler,7,0.8312682510873242,spam_base
+GAUSS,Standar_scaler,8,0.8225029654295228,spam_base
+GAUSS,Standar_scaler,9,0.8402709400611708,spam_base
+GAUSS,Standar_scaler,10,0.8124442927310311,spam_base
+GAUSS,Power_transformer,1,0.8696598091787786,spam_base
+GAUSS,Power_transformer,2,0.8819707686423733,spam_base
+GAUSS,Power_transformer,3,0.8651732902810412,spam_base
+GAUSS,Power_transformer,4,0.8101148705393364,spam_base
+GAUSS,Power_transformer,5,0.885130332891527,spam_base
+GAUSS,Power_transformer,6,0.8694432819091875,spam_base
+GAUSS,Power_transformer,7,0.8910263538307572,spam_base
+GAUSS,Power_transformer,8,0.8808427354363344,spam_base
+GAUSS,Power_transformer,9,0.903217125382263,spam_base
+GAUSS,Power_transformer,10,0.8494387647047499,spam_base
+KNN,Sin_scaler,1,0.7932602985457109,spam_base
+KNN,Sin_scaler,2,0.795045446444484,spam_base
+KNN,Sin_scaler,3,0.8100743187448389,spam_base
+KNN,Sin_scaler,4,0.815360829340086,spam_base
+KNN,Sin_scaler,5,0.8215819991260758,spam_base
+KNN,Sin_scaler,6,0.7940964940074737,spam_base
+KNN,Sin_scaler,7,0.7755883136935386,spam_base
+KNN,Sin_scaler,8,0.8197492163009404,spam_base
+KNN,Sin_scaler,9,0.7888189559422436,spam_base
+KNN,Sin_scaler,10,0.7822098597384151,spam_base
+KNN,Robust_scaler,1,0.8812750108958358,spam_base
+KNN,Robust_scaler,2,0.9083592318112996,spam_base
+KNN,Robust_scaler,3,0.9011746131670588,spam_base
+KNN,Robust_scaler,4,0.9013835223731772,spam_base
+KNN,Robust_scaler,5,0.9045379081350304,spam_base
+KNN,Robust_scaler,6,0.9035754926034617,spam_base
+KNN,Robust_scaler,7,0.8967967094603015,spam_base
+KNN,Robust_scaler,8,0.8974226829667145,spam_base
+KNN,Robust_scaler,9,0.9109230929647119,spam_base
+KNN,Robust_scaler,10,0.900742175542832,spam_base
+KNN,Standar_scaler,1,0.8912607618822974,spam_base
+KNN,Standar_scaler,2,0.9061649526595719,spam_base
+KNN,Standar_scaler,3,0.9043545416740926,spam_base
+KNN,Standar_scaler,4,0.9110996585711525,spam_base
+KNN,Standar_scaler,5,0.9271272698469277,spam_base
+KNN,Standar_scaler,6,0.8972189534208214,spam_base
+KNN,Standar_scaler,7,0.8967967094603015,spam_base
+KNN,Standar_scaler,8,0.9263764404609475,spam_base
+KNN,Standar_scaler,9,0.9015876332771119,spam_base
+KNN,Standar_scaler,10,0.8895646606914213,spam_base
+KNN,Power_transformer,1,0.9178057767740402,spam_base
+KNN,Power_transformer,2,0.9449002814876923,spam_base
+KNN,Power_transformer,3,0.9362363611160617,spam_base
+KNN,Power_transformer,4,0.9358514622679098,spam_base
+KNN,Power_transformer,5,0.9228659919906887,spam_base
+KNN,Power_transformer,6,0.9427835077192511,spam_base
+KNN,Power_transformer,7,0.9311253518596154,spam_base
+KNN,Power_transformer,8,0.9403086382783334,spam_base
+KNN,Power_transformer,9,0.9471399093684267,spam_base
+KNN,Power_transformer,10,0.9219420654408976,spam_base
+SVM,Sin_scaler,1,0.14166666666666666,heart_clibeland
+SVM,Sin_scaler,2,0.14166666666666666,heart_clibeland
+SVM,Sin_scaler,3,0.14166666666666666,heart_clibeland
+SVM,Sin_scaler,4,0.1446808510638298,heart_clibeland
+SVM,Sin_scaler,5,0.1391304347826087,heart_clibeland
+SVM,Sin_scaler,6,0.1391304347826087,heart_clibeland
+SVM,Sin_scaler,7,0.1391304347826087,heart_clibeland
+SVM,Sin_scaler,8,0.1391304347826087,heart_clibeland
+SVM,Sin_scaler,9,0.1391304347826087,heart_clibeland
+SVM,Sin_scaler,10,0.1391304347826087,heart_clibeland
+SVM,Robust_scaler,1,0.20221729490022172,heart_clibeland
+SVM,Robust_scaler,2,0.3237837837837838,heart_clibeland
+SVM,Robust_scaler,3,0.3456898656898656,heart_clibeland
+SVM,Robust_scaler,4,0.20842105263157892,heart_clibeland
+SVM,Robust_scaler,5,0.31842105263157894,heart_clibeland
+SVM,Robust_scaler,6,0.2611111111111111,heart_clibeland
+SVM,Robust_scaler,7,0.4333333333333333,heart_clibeland
+SVM,Robust_scaler,8,0.3714285714285714,heart_clibeland
+SVM,Robust_scaler,9,0.2879120879120879,heart_clibeland
+SVM,Robust_scaler,10,0.19789473684210526,heart_clibeland
+SVM,Standar_scaler,1,0.22666666666666666,heart_clibeland
+SVM,Standar_scaler,2,0.4076190476190476,heart_clibeland
+SVM,Standar_scaler,3,0.2578947368421053,heart_clibeland
+SVM,Standar_scaler,4,0.16216216216216217,heart_clibeland
+SVM,Standar_scaler,5,0.26882882882882886,heart_clibeland
+SVM,Standar_scaler,6,0.20779220779220778,heart_clibeland
+SVM,Standar_scaler,7,0.4333333333333333,heart_clibeland
+SVM,Standar_scaler,8,0.3173160173160173,heart_clibeland
+SVM,Standar_scaler,9,0.3422305764411027,heart_clibeland
+SVM,Standar_scaler,10,0.19384615384615386,heart_clibeland
+SVM,Power_transformer,1,0.19246119733924613,heart_clibeland
+SVM,Power_transformer,2,0.3942857142857143,heart_clibeland
+SVM,Power_transformer,3,0.28609986504723345,heart_clibeland
+SVM,Power_transformer,4,0.15789473684210525,heart_clibeland
+SVM,Power_transformer,5,0.2796396396396396,heart_clibeland
+SVM,Power_transformer,6,0.22857142857142856,heart_clibeland
+SVM,Power_transformer,7,0.4215873015873016,heart_clibeland
+SVM,Power_transformer,8,0.29075630252100837,heart_clibeland
+SVM,Power_transformer,9,0.15238095238095237,heart_clibeland
+SVM,Power_transformer,10,0.15,heart_clibeland
+RF,Sin_scaler,1,0.37609756097560976,heart_clibeland
+RF,Sin_scaler,2,0.3063063063063063,heart_clibeland
+RF,Sin_scaler,3,0.20849420849420852,heart_clibeland
+RF,Sin_scaler,4,0.20303030303030303,heart_clibeland
+RF,Sin_scaler,5,0.19636363636363638,heart_clibeland
+RF,Sin_scaler,6,0.3280578898225957,heart_clibeland
+RF,Sin_scaler,7,0.46741741741741744,heart_clibeland
+RF,Sin_scaler,8,0.36317460317460315,heart_clibeland
+RF,Sin_scaler,9,0.21904761904761902,heart_clibeland
+RF,Sin_scaler,10,0.19852579852579852,heart_clibeland
+RF,Robust_scaler,1,0.37609756097560976,heart_clibeland
+RF,Robust_scaler,2,0.3063063063063063,heart_clibeland
+RF,Robust_scaler,3,0.2126984126984127,heart_clibeland
+RF,Robust_scaler,4,0.20303030303030303,heart_clibeland
+RF,Robust_scaler,5,0.19636363636363638,heart_clibeland
+RF,Robust_scaler,6,0.3280578898225957,heart_clibeland
+RF,Robust_scaler,7,0.46741741741741744,heart_clibeland
+RF,Robust_scaler,8,0.36317460317460315,heart_clibeland
+RF,Robust_scaler,9,0.21904761904761902,heart_clibeland
+RF,Robust_scaler,10,0.19852579852579852,heart_clibeland
+RF,Standar_scaler,1,0.29246119733924614,heart_clibeland
+RF,Standar_scaler,2,0.31228070175438594,heart_clibeland
+RF,Standar_scaler,3,0.2126984126984127,heart_clibeland
+RF,Standar_scaler,4,0.20303030303030303,heart_clibeland
+RF,Standar_scaler,5,0.19636363636363638,heart_clibeland
+RF,Standar_scaler,6,0.3280578898225957,heart_clibeland
+RF,Standar_scaler,7,0.46741741741741744,heart_clibeland
+RF,Standar_scaler,8,0.36317460317460315,heart_clibeland
+RF,Standar_scaler,9,0.21904761904761902,heart_clibeland
+RF,Standar_scaler,10,0.19852579852579852,heart_clibeland
+RF,Power_transformer,1,0.29246119733924614,heart_clibeland
+RF,Power_transformer,2,0.28725868725868725,heart_clibeland
+RF,Power_transformer,3,0.20571428571428568,heart_clibeland
+RF,Power_transformer,4,0.2,heart_clibeland
+RF,Power_transformer,5,0.2,heart_clibeland
+RF,Power_transformer,6,0.3280578898225957,heart_clibeland
+RF,Power_transformer,7,0.5545602745602746,heart_clibeland
+RF,Power_transformer,8,0.36317460317460315,heart_clibeland
+RF,Power_transformer,9,0.21904761904761902,heart_clibeland
+RF,Power_transformer,10,0.19852579852579852,heart_clibeland
+GAUSS,Sin_scaler,1,0.3053571428571429,heart_clibeland
+GAUSS,Sin_scaler,2,0.3155657962109575,heart_clibeland
+GAUSS,Sin_scaler,3,0.18627450980392155,heart_clibeland
+GAUSS,Sin_scaler,4,0.2535064935064935,heart_clibeland
+GAUSS,Sin_scaler,5,0.4214743589743589,heart_clibeland
+GAUSS,Sin_scaler,6,0.275,heart_clibeland
+GAUSS,Sin_scaler,7,0.4704761904761905,heart_clibeland
+GAUSS,Sin_scaler,8,0.27138225758915413,heart_clibeland
+GAUSS,Sin_scaler,9,0.2726797385620915,heart_clibeland
+GAUSS,Sin_scaler,10,0.23743315508021387,heart_clibeland
+GAUSS,Robust_scaler,1,0.3053571428571429,heart_clibeland
+GAUSS,Robust_scaler,2,0.3155657962109575,heart_clibeland
+GAUSS,Robust_scaler,3,0.14761904761904762,heart_clibeland
+GAUSS,Robust_scaler,4,0.2535064935064935,heart_clibeland
+GAUSS,Robust_scaler,5,0.4214743589743589,heart_clibeland
+GAUSS,Robust_scaler,6,0.275,heart_clibeland
+GAUSS,Robust_scaler,7,0.4704761904761905,heart_clibeland
+GAUSS,Robust_scaler,8,0.27138225758915413,heart_clibeland
+GAUSS,Robust_scaler,9,0.2726797385620915,heart_clibeland
+GAUSS,Robust_scaler,10,0.23743315508021387,heart_clibeland
+GAUSS,Standar_scaler,1,0.3053571428571429,heart_clibeland
+GAUSS,Standar_scaler,2,0.3155657962109575,heart_clibeland
+GAUSS,Standar_scaler,3,0.15585284280936454,heart_clibeland
+GAUSS,Standar_scaler,4,0.2535064935064935,heart_clibeland
+GAUSS,Standar_scaler,5,0.4214743589743589,heart_clibeland
+GAUSS,Standar_scaler,6,0.275,heart_clibeland
+GAUSS,Standar_scaler,7,0.4704761904761905,heart_clibeland
+GAUSS,Standar_scaler,8,0.27138225758915413,heart_clibeland
+GAUSS,Standar_scaler,9,0.2726797385620915,heart_clibeland
+GAUSS,Standar_scaler,10,0.23743315508021387,heart_clibeland
+GAUSS,Power_transformer,1,0.3148809523809524,heart_clibeland
+GAUSS,Power_transformer,2,0.2541025641025641,heart_clibeland
+GAUSS,Power_transformer,3,0.14761904761904762,heart_clibeland
+GAUSS,Power_transformer,4,0.26158730158730154,heart_clibeland
+GAUSS,Power_transformer,5,0.29637717121588086,heart_clibeland
+GAUSS,Power_transformer,6,0.29774193548387096,heart_clibeland
+GAUSS,Power_transformer,7,0.3778499278499278,heart_clibeland
+GAUSS,Power_transformer,8,0.2317241379310345,heart_clibeland
+GAUSS,Power_transformer,9,0.24,heart_clibeland
+GAUSS,Power_transformer,10,0.4510695187165775,heart_clibeland
+KNN,Sin_scaler,1,0.19609756097560976,heart_clibeland
+KNN,Sin_scaler,2,0.20073260073260074,heart_clibeland
+KNN,Sin_scaler,3,0.16333333333333333,heart_clibeland
+KNN,Sin_scaler,4,0.181029810298103,heart_clibeland
+KNN,Sin_scaler,5,0.1807017543859649,heart_clibeland
+KNN,Sin_scaler,6,0.12631578947368421,heart_clibeland
+KNN,Sin_scaler,7,0.15609756097560976,heart_clibeland
+KNN,Sin_scaler,8,0.12,heart_clibeland
+KNN,Sin_scaler,9,0.22883720930232557,heart_clibeland
+KNN,Sin_scaler,10,0.13333333333333333,heart_clibeland
+KNN,Robust_scaler,1,0.3712550607287449,heart_clibeland
+KNN,Robust_scaler,2,0.3444733044733045,heart_clibeland
+KNN,Robust_scaler,3,0.22714285714285715,heart_clibeland
+KNN,Robust_scaler,4,0.1919191919191919,heart_clibeland
+KNN,Robust_scaler,5,0.23963963963963963,heart_clibeland
+KNN,Robust_scaler,6,0.2,heart_clibeland
+KNN,Robust_scaler,7,0.23809523809523808,heart_clibeland
+KNN,Robust_scaler,8,0.2474747474747475,heart_clibeland
+KNN,Robust_scaler,9,0.27456027456027454,heart_clibeland
+KNN,Robust_scaler,10,0.2015873015873016,heart_clibeland
+KNN,Standar_scaler,1,0.40854700854700854,heart_clibeland
+KNN,Standar_scaler,2,0.3419480519480519,heart_clibeland
+KNN,Standar_scaler,3,0.2652380952380952,heart_clibeland
+KNN,Standar_scaler,4,0.20444444444444443,heart_clibeland
+KNN,Standar_scaler,5,0.1954954954954955,heart_clibeland
+KNN,Standar_scaler,6,0.24952380952380954,heart_clibeland
+KNN,Standar_scaler,7,0.3367965367965368,heart_clibeland
+KNN,Standar_scaler,8,0.33852813852813846,heart_clibeland
+KNN,Standar_scaler,9,0.31777777777777777,heart_clibeland
+KNN,Standar_scaler,10,0.15384615384615385,heart_clibeland
+KNN,Power_transformer,1,0.3511155511155511,heart_clibeland
+KNN,Power_transformer,2,0.37333333333333335,heart_clibeland
+KNN,Power_transformer,3,0.22882882882882885,heart_clibeland
+KNN,Power_transformer,4,0.20216216216216218,heart_clibeland
+KNN,Power_transformer,5,0.2,heart_clibeland
+KNN,Power_transformer,6,0.21714285714285717,heart_clibeland
+KNN,Power_transformer,7,0.47778554778554777,heart_clibeland
+KNN,Power_transformer,8,0.26857142857142857,heart_clibeland
+KNN,Power_transformer,9,0.24666666666666667,heart_clibeland
+KNN,Power_transformer,10,0.16216216216216217,heart_clibeland
+SVM,Sin_scaler,1,0.2212166918049271,dropout
+SVM,Sin_scaler,2,0.2218875502008032,dropout
+SVM,Sin_scaler,3,0.2218875502008032,dropout
+SVM,Sin_scaler,4,0.2218875502008032,dropout
+SVM,Sin_scaler,5,0.2222222222222222,dropout
+SVM,Sin_scaler,6,0.2222222222222222,dropout
+SVM,Sin_scaler,7,0.2222222222222222,dropout
+SVM,Sin_scaler,8,0.2222222222222222,dropout
+SVM,Sin_scaler,9,0.2222222222222222,dropout
+SVM,Sin_scaler,10,0.2222222222222222,dropout
+SVM,Robust_scaler,1,0.6296036301154416,dropout
+SVM,Robust_scaler,2,0.6262225635706798,dropout
+SVM,Robust_scaler,3,0.6598451774597786,dropout
+SVM,Robust_scaler,4,0.6219491988691145,dropout
+SVM,Robust_scaler,5,0.651057385997145,dropout
+SVM,Robust_scaler,6,0.6146983525975404,dropout
+SVM,Robust_scaler,7,0.6586226764778941,dropout
+SVM,Robust_scaler,8,0.6335488798903434,dropout
+SVM,Robust_scaler,9,0.6501583135441403,dropout
+SVM,Robust_scaler,10,0.5674771241830064,dropout
+SVM,Standar_scaler,1,0.6991871531533844,dropout
+SVM,Standar_scaler,2,0.672505422199294,dropout
+SVM,Standar_scaler,3,0.7006467162673579,dropout
+SVM,Standar_scaler,4,0.6518948438404379,dropout
+SVM,Standar_scaler,5,0.7077334212652779,dropout
+SVM,Standar_scaler,6,0.6816679293443334,dropout
+SVM,Standar_scaler,7,0.700947919940823,dropout
+SVM,Standar_scaler,8,0.670533169336275,dropout
+SVM,Standar_scaler,9,0.6726081122050264,dropout
+SVM,Standar_scaler,10,0.6389835057079747,dropout
+SVM,Power_transformer,1,0.712818130432661,dropout
+SVM,Power_transformer,2,0.6802656922503784,dropout
+SVM,Power_transformer,3,0.7025893509637734,dropout
+SVM,Power_transformer,4,0.6564515800047933,dropout
+SVM,Power_transformer,5,0.6925898392334003,dropout
+SVM,Power_transformer,6,0.7053902161289836,dropout
+SVM,Power_transformer,7,0.6996617790489816,dropout
+SVM,Power_transformer,8,0.6682617027496301,dropout
+SVM,Power_transformer,9,0.6673111473228447,dropout
+SVM,Power_transformer,10,0.6714604670209554,dropout
+RF,Sin_scaler,1,0.7075485183459742,dropout
+RF,Sin_scaler,2,0.6991912347643573,dropout
+RF,Sin_scaler,3,0.6940034072487601,dropout
+RF,Sin_scaler,4,0.6995630696268633,dropout
+RF,Sin_scaler,5,0.6927064765300059,dropout
+RF,Sin_scaler,6,0.6998132266056795,dropout
+RF,Sin_scaler,7,0.7058570001733179,dropout
+RF,Sin_scaler,8,0.669366665296109,dropout
+RF,Sin_scaler,9,0.7003200204813108,dropout
+RF,Sin_scaler,10,0.6488270366839258,dropout
+RF,Robust_scaler,1,0.7075485183459742,dropout
+RF,Robust_scaler,2,0.703917445101971,dropout
+RF,Robust_scaler,3,0.6938034188034189,dropout
+RF,Robust_scaler,4,0.697593683646795,dropout
+RF,Robust_scaler,5,0.6972208782425179,dropout
+RF,Robust_scaler,6,0.697388984181437,dropout
+RF,Robust_scaler,7,0.7097946196013484,dropout
+RF,Robust_scaler,8,0.669366665296109,dropout
+RF,Robust_scaler,9,0.7054563918757467,dropout
+RF,Robust_scaler,10,0.660121527048942,dropout
+RF,Standar_scaler,1,0.7057429345610907,dropout
+RF,Standar_scaler,2,0.7018576603544391,dropout
+RF,Standar_scaler,3,0.6938034188034189,dropout
+RF,Standar_scaler,4,0.7077529502692704,dropout
+RF,Standar_scaler,5,0.6932239266657767,dropout
+RF,Standar_scaler,6,0.7070534168968384,dropout
+RF,Standar_scaler,7,0.7008302541115183,dropout
+RF,Standar_scaler,8,0.6647091527488865,dropout
+RF,Standar_scaler,9,0.6991836648737543,dropout
+RF,Standar_scaler,10,0.6553563332589826,dropout
+RF,Power_transformer,1,0.7029171644763043,dropout
+RF,Power_transformer,2,0.6862236315422784,dropout
+RF,Power_transformer,3,0.7045224807019118,dropout
+RF,Power_transformer,4,0.7046521281510363,dropout
+RF,Power_transformer,5,0.7178226893046108,dropout
+RF,Power_transformer,6,0.6865353253015826,dropout
+RF,Power_transformer,7,0.7078176483349105,dropout
+RF,Power_transformer,8,0.6746351231394893,dropout
+RF,Power_transformer,9,0.7147736883853794,dropout
+RF,Power_transformer,10,0.6655232956491949,dropout
+GAUSS,Sin_scaler,1,0.5928647237492783,dropout
+GAUSS,Sin_scaler,2,0.5947895694111062,dropout
+GAUSS,Sin_scaler,3,0.6091855480710349,dropout
+GAUSS,Sin_scaler,4,0.560763065499465,dropout
+GAUSS,Sin_scaler,5,0.5758175836148546,dropout
+GAUSS,Sin_scaler,6,0.6352853593984674,dropout
+GAUSS,Sin_scaler,7,0.5789813761964521,dropout
+GAUSS,Sin_scaler,8,0.6069602091938862,dropout
+GAUSS,Sin_scaler,9,0.6149482994043546,dropout
+GAUSS,Sin_scaler,10,0.558784675281046,dropout
+GAUSS,Robust_scaler,1,0.5782980182324923,dropout
+GAUSS,Robust_scaler,2,0.5932295642169688,dropout
+GAUSS,Robust_scaler,3,0.6113924187588923,dropout
+GAUSS,Robust_scaler,4,0.5639248840700688,dropout
+GAUSS,Robust_scaler,5,0.5736876160429804,dropout
+GAUSS,Robust_scaler,6,0.629522372821176,dropout
+GAUSS,Robust_scaler,7,0.5629756731871413,dropout
+GAUSS,Robust_scaler,8,0.5988855873719308,dropout
+GAUSS,Robust_scaler,9,0.6026635258278309,dropout
+GAUSS,Robust_scaler,10,0.5612067700945654,dropout
+GAUSS,Standar_scaler,1,0.5782980182324923,dropout
+GAUSS,Standar_scaler,2,0.5932295642169688,dropout
+GAUSS,Standar_scaler,3,0.6113924187588923,dropout
+GAUSS,Standar_scaler,4,0.5639248840700688,dropout
+GAUSS,Standar_scaler,5,0.5736876160429804,dropout
+GAUSS,Standar_scaler,6,0.629522372821176,dropout
+GAUSS,Standar_scaler,7,0.5629756731871413,dropout
+GAUSS,Standar_scaler,8,0.5988855873719308,dropout
+GAUSS,Standar_scaler,9,0.6026635258278309,dropout
+GAUSS,Standar_scaler,10,0.5612067700945654,dropout
+GAUSS,Power_transformer,1,0.5669319457198245,dropout
+GAUSS,Power_transformer,2,0.5941097216959287,dropout
+GAUSS,Power_transformer,3,0.6449707602339182,dropout
+GAUSS,Power_transformer,4,0.5768457783961659,dropout
+GAUSS,Power_transformer,5,0.5917309037775543,dropout
+GAUSS,Power_transformer,6,0.6585605985768458,dropout
+GAUSS,Power_transformer,7,0.6062231439484363,dropout
+GAUSS,Power_transformer,8,0.6055770041613963,dropout
+GAUSS,Power_transformer,9,0.6230304858154181,dropout
+GAUSS,Power_transformer,10,0.5914211700609077,dropout
+KNN,Sin_scaler,1,0.5190579388459248,dropout
+KNN,Sin_scaler,2,0.5312604847810837,dropout
+KNN,Sin_scaler,3,0.5167234656596359,dropout
+KNN,Sin_scaler,4,0.4984566282103228,dropout
+KNN,Sin_scaler,5,0.5300306158524041,dropout
+KNN,Sin_scaler,6,0.5195476981886462,dropout
+KNN,Sin_scaler,7,0.5651698247742498,dropout
+KNN,Sin_scaler,8,0.5214663792139936,dropout
+KNN,Sin_scaler,9,0.5369968391964101,dropout
+KNN,Sin_scaler,10,0.5451716285468095,dropout
+KNN,Robust_scaler,1,0.6143104355008268,dropout
+KNN,Robust_scaler,2,0.5731877801077259,dropout
+KNN,Robust_scaler,3,0.6338760018046913,dropout
+KNN,Robust_scaler,4,0.6500971512902166,dropout
+KNN,Robust_scaler,5,0.6510830955658259,dropout
+KNN,Robust_scaler,6,0.589331350936329,dropout
+KNN,Robust_scaler,7,0.6146528784533701,dropout
+KNN,Robust_scaler,8,0.6094370979780172,dropout
+KNN,Robust_scaler,9,0.6428748451053284,dropout
+KNN,Robust_scaler,10,0.5779336502740758,dropout
+KNN,Standar_scaler,1,0.6254789925521633,dropout
+KNN,Standar_scaler,2,0.5951564225248436,dropout
+KNN,Standar_scaler,3,0.6043778810122152,dropout
+KNN,Standar_scaler,4,0.5714498828667661,dropout
+KNN,Standar_scaler,5,0.6539402963810627,dropout
+KNN,Standar_scaler,6,0.6657172694060546,dropout
+KNN,Standar_scaler,7,0.6223859953345307,dropout
+KNN,Standar_scaler,8,0.5822619275019468,dropout
+KNN,Standar_scaler,9,0.6210035744988914,dropout
+KNN,Standar_scaler,10,0.5765541803307592,dropout
+KNN,Power_transformer,1,0.5955117531802815,dropout
+KNN,Power_transformer,2,0.5875503486065959,dropout
+KNN,Power_transformer,3,0.6138883512211658,dropout
+KNN,Power_transformer,4,0.6175438548782434,dropout
+KNN,Power_transformer,5,0.6504194592546785,dropout
+KNN,Power_transformer,6,0.6312015484175598,dropout
+KNN,Power_transformer,7,0.6164181719450711,dropout
+KNN,Power_transformer,8,0.59855109739369,dropout
+KNN,Power_transformer,9,0.605064718992195,dropout
+KNN,Power_transformer,10,0.5986083730824263,dropout
+SVM,Sin_scaler,1,0.25003895146857563,steel_plates_fault
+SVM,Sin_scaler,2,0.23171163202122955,steel_plates_fault
+SVM,Sin_scaler,3,0.2430481870167422,steel_plates_fault
+SVM,Sin_scaler,4,0.2450246360020796,steel_plates_fault
+SVM,Sin_scaler,5,0.25999106614356055,steel_plates_fault
+SVM,Sin_scaler,6,0.2782369974049916,steel_plates_fault
+SVM,Sin_scaler,7,0.24761724427227064,steel_plates_fault
+SVM,Sin_scaler,8,0.2694317330892753,steel_plates_fault
+SVM,Sin_scaler,9,0.25342403628117915,steel_plates_fault
+SVM,Sin_scaler,10,0.23329519959126552,steel_plates_fault
+SVM,Robust_scaler,1,0.5763865956552566,steel_plates_fault
+SVM,Robust_scaler,2,0.5226545086119555,steel_plates_fault
+SVM,Robust_scaler,3,0.5447056161341876,steel_plates_fault
+SVM,Robust_scaler,4,0.5575542060449559,steel_plates_fault
+SVM,Robust_scaler,5,0.5782465153893724,steel_plates_fault
+SVM,Robust_scaler,6,0.5589774371286976,steel_plates_fault
+SVM,Robust_scaler,7,0.5222510728839843,steel_plates_fault
+SVM,Robust_scaler,8,0.5282745705926299,steel_plates_fault
+SVM,Robust_scaler,9,0.5746918891976657,steel_plates_fault
+SVM,Robust_scaler,10,0.49695489983982954,steel_plates_fault
+SVM,Standar_scaler,1,0.821709310248636,steel_plates_fault
+SVM,Standar_scaler,2,0.7399232856350187,steel_plates_fault
+SVM,Standar_scaler,3,0.7606076290089169,steel_plates_fault
+SVM,Standar_scaler,4,0.7717634227682314,steel_plates_fault
+SVM,Standar_scaler,5,0.7750998156581649,steel_plates_fault
+SVM,Standar_scaler,6,0.769266917293233,steel_plates_fault
+SVM,Standar_scaler,7,0.8195040216875629,steel_plates_fault
+SVM,Standar_scaler,8,0.755880111499254,steel_plates_fault
+SVM,Standar_scaler,9,0.8026533690399236,steel_plates_fault
+SVM,Standar_scaler,10,0.7332677287765224,steel_plates_fault
+SVM,Power_transformer,1,0.7859095580678314,steel_plates_fault
+SVM,Power_transformer,2,0.686285357644384,steel_plates_fault
+SVM,Power_transformer,3,0.7035452551345865,steel_plates_fault
+SVM,Power_transformer,4,0.7483543738153043,steel_plates_fault
+SVM,Power_transformer,5,0.7965855526877288,steel_plates_fault
+SVM,Power_transformer,6,0.7569197412134988,steel_plates_fault
+SVM,Power_transformer,7,0.7734574831997939,steel_plates_fault
+SVM,Power_transformer,8,0.6931041037255615,steel_plates_fault
+SVM,Power_transformer,9,0.7473281778174444,steel_plates_fault
+SVM,Power_transformer,10,0.7687321065380575,steel_plates_fault
+RF,Sin_scaler,1,0.8332487036741102,steel_plates_fault
+RF,Sin_scaler,2,0.8021156620626556,steel_plates_fault
+RF,Sin_scaler,3,0.7541581225791752,steel_plates_fault
+RF,Sin_scaler,4,0.8350389884888013,steel_plates_fault
+RF,Sin_scaler,5,0.8210194614599248,steel_plates_fault
+RF,Sin_scaler,6,0.7963163141609148,steel_plates_fault
+RF,Sin_scaler,7,0.795528554525967,steel_plates_fault
+RF,Sin_scaler,8,0.7619668088570785,steel_plates_fault
+RF,Sin_scaler,9,0.8020887403827512,steel_plates_fault
+RF,Sin_scaler,10,0.780322390857781,steel_plates_fault
+RF,Robust_scaler,1,0.8332487036741102,steel_plates_fault
+RF,Robust_scaler,2,0.8045851700423615,steel_plates_fault
+RF,Robust_scaler,3,0.7605841910381741,steel_plates_fault
+RF,Robust_scaler,4,0.8350389884888013,steel_plates_fault
+RF,Robust_scaler,5,0.8185678928536071,steel_plates_fault
+RF,Robust_scaler,6,0.7963163141609148,steel_plates_fault
+RF,Robust_scaler,7,0.7922994235620628,steel_plates_fault
+RF,Robust_scaler,8,0.7619668088570785,steel_plates_fault
+RF,Robust_scaler,9,0.8046121626510956,steel_plates_fault
+RF,Robust_scaler,10,0.780322390857781,steel_plates_fault
+RF,Standar_scaler,1,0.8307134201888665,steel_plates_fault
+RF,Standar_scaler,2,0.8021156620626556,steel_plates_fault
+RF,Standar_scaler,3,0.753083457895488,steel_plates_fault
+RF,Standar_scaler,4,0.8350389884888013,steel_plates_fault
+RF,Standar_scaler,5,0.8210194614599248,steel_plates_fault
+RF,Standar_scaler,6,0.7963163141609148,steel_plates_fault
+RF,Standar_scaler,7,0.7922994235620628,steel_plates_fault
+RF,Standar_scaler,8,0.7619668088570785,steel_plates_fault
+RF,Standar_scaler,9,0.8020887403827512,steel_plates_fault
+RF,Standar_scaler,10,0.780322390857781,steel_plates_fault
+RF,Power_transformer,1,0.7983113225749507,steel_plates_fault
+RF,Power_transformer,2,0.7465165964291015,steel_plates_fault
+RF,Power_transformer,3,0.7353424090165273,steel_plates_fault
+RF,Power_transformer,4,0.8185347567196882,steel_plates_fault
+RF,Power_transformer,5,0.8007242346968375,steel_plates_fault
+RF,Power_transformer,6,0.7697491667361599,steel_plates_fault
+RF,Power_transformer,7,0.8135406030894752,steel_plates_fault
+RF,Power_transformer,8,0.7502123478187414,steel_plates_fault
+RF,Power_transformer,9,0.8190476190476191,steel_plates_fault
+RF,Power_transformer,10,0.7662086748810406,steel_plates_fault
+GAUSS,Sin_scaler,1,0.4035742207416976,steel_plates_fault
+GAUSS,Sin_scaler,2,0.41336097102108255,steel_plates_fault
+GAUSS,Sin_scaler,3,0.37231521826205377,steel_plates_fault
+GAUSS,Sin_scaler,4,0.33848217862831864,steel_plates_fault
+GAUSS,Sin_scaler,5,0.3695780019067691,steel_plates_fault
+GAUSS,Sin_scaler,6,0.3838042698141221,steel_plates_fault
+GAUSS,Sin_scaler,7,0.4565003798722286,steel_plates_fault
+GAUSS,Sin_scaler,8,0.34723112139861556,steel_plates_fault
+GAUSS,Sin_scaler,9,0.38706805624098856,steel_plates_fault
+GAUSS,Sin_scaler,10,0.37899778792635935,steel_plates_fault
+GAUSS,Robust_scaler,1,0.6582717035702724,steel_plates_fault
+GAUSS,Robust_scaler,2,0.6610293079397106,steel_plates_fault
+GAUSS,Robust_scaler,3,0.6210256361666965,steel_plates_fault
+GAUSS,Robust_scaler,4,0.6687704106252912,steel_plates_fault
+GAUSS,Robust_scaler,5,0.6610261266978188,steel_plates_fault
+GAUSS,Robust_scaler,6,0.6359433994728113,steel_plates_fault
+GAUSS,Robust_scaler,7,0.5888678232265109,steel_plates_fault
+GAUSS,Robust_scaler,8,0.6089777564446565,steel_plates_fault
+GAUSS,Robust_scaler,9,0.660556343360127,steel_plates_fault
+GAUSS,Robust_scaler,10,0.607279003241075,steel_plates_fault
+GAUSS,Standar_scaler,1,0.6582717035702724,steel_plates_fault
+GAUSS,Standar_scaler,2,0.6610293079397106,steel_plates_fault
+GAUSS,Standar_scaler,3,0.6210256361666965,steel_plates_fault
+GAUSS,Standar_scaler,4,0.6687704106252912,steel_plates_fault
+GAUSS,Standar_scaler,5,0.6610261266978188,steel_plates_fault
+GAUSS,Standar_scaler,6,0.6359433994728113,steel_plates_fault
+GAUSS,Standar_scaler,7,0.5888678232265109,steel_plates_fault
+GAUSS,Standar_scaler,8,0.6089777564446565,steel_plates_fault
+GAUSS,Standar_scaler,9,0.660556343360127,steel_plates_fault
+GAUSS,Standar_scaler,10,0.6055984269077899,steel_plates_fault
+GAUSS,Power_transformer,1,0.6564175558740776,steel_plates_fault
+GAUSS,Power_transformer,2,0.6491716662884539,steel_plates_fault
+GAUSS,Power_transformer,3,0.6798913417907368,steel_plates_fault
+GAUSS,Power_transformer,4,0.6350918916307909,steel_plates_fault
+GAUSS,Power_transformer,5,0.7064576123452829,steel_plates_fault
+GAUSS,Power_transformer,6,0.657295115607136,steel_plates_fault
+GAUSS,Power_transformer,7,0.6167799085446145,steel_plates_fault
+GAUSS,Power_transformer,8,0.5832301053966151,steel_plates_fault
+GAUSS,Power_transformer,9,0.6367001162156551,steel_plates_fault
+GAUSS,Power_transformer,10,0.6245607330183096,steel_plates_fault
+KNN,Sin_scaler,1,0.39792039065476664,steel_plates_fault
+KNN,Sin_scaler,2,0.3402475238546599,steel_plates_fault
+KNN,Sin_scaler,3,0.3018427687137132,steel_plates_fault
+KNN,Sin_scaler,4,0.377702179300986,steel_plates_fault
+KNN,Sin_scaler,5,0.34662084664416437,steel_plates_fault
+KNN,Sin_scaler,6,0.2946520146520147,steel_plates_fault
+KNN,Sin_scaler,7,0.32543274648537807,steel_plates_fault
+KNN,Sin_scaler,8,0.34762998766758163,steel_plates_fault
+KNN,Sin_scaler,9,0.3150040065583415,steel_plates_fault
+KNN,Sin_scaler,10,0.3011613011613012,steel_plates_fault
+KNN,Robust_scaler,1,0.8058274703274703,steel_plates_fault
+KNN,Robust_scaler,2,0.696448678122957,steel_plates_fault
+KNN,Robust_scaler,3,0.702309048943364,steel_plates_fault
+KNN,Robust_scaler,4,0.8017673369101941,steel_plates_fault
+KNN,Robust_scaler,5,0.7276553096625429,steel_plates_fault
+KNN,Robust_scaler,6,0.7288567436182737,steel_plates_fault
+KNN,Robust_scaler,7,0.7904371156009458,steel_plates_fault
+KNN,Robust_scaler,8,0.7633935671530391,steel_plates_fault
+KNN,Robust_scaler,9,0.7576921898458805,steel_plates_fault
+KNN,Robust_scaler,10,0.7700420068706515,steel_plates_fault
+KNN,Standar_scaler,1,0.8095560272017038,steel_plates_fault
+KNN,Standar_scaler,2,0.7437192631884024,steel_plates_fault
+KNN,Standar_scaler,3,0.7013264705774518,steel_plates_fault
+KNN,Standar_scaler,4,0.7728221229096448,steel_plates_fault
+KNN,Standar_scaler,5,0.789089536732983,steel_plates_fault
+KNN,Standar_scaler,6,0.7279864657312078,steel_plates_fault
+KNN,Standar_scaler,7,0.7892206008277436,steel_plates_fault
+KNN,Standar_scaler,8,0.748390458297579,steel_plates_fault
+KNN,Standar_scaler,9,0.734093387528502,steel_plates_fault
+KNN,Standar_scaler,10,0.737128152442554,steel_plates_fault
+KNN,Power_transformer,1,0.7783833535809821,steel_plates_fault
+KNN,Power_transformer,2,0.643651386697581,steel_plates_fault
+KNN,Power_transformer,3,0.6912875362375976,steel_plates_fault
+KNN,Power_transformer,4,0.7100504679682825,steel_plates_fault
+KNN,Power_transformer,5,0.7475014101544714,steel_plates_fault
+KNN,Power_transformer,6,0.6798633002608158,steel_plates_fault
+KNN,Power_transformer,7,0.7402440344469331,steel_plates_fault
+KNN,Power_transformer,8,0.6870961790372873,steel_plates_fault
+KNN,Power_transformer,9,0.7484870684870685,steel_plates_fault
+KNN,Power_transformer,10,0.7470594453787731,steel_plates_fault
+SVM,Sin_scaler,1,0.8433277027027026,data_biodeg
+SVM,Sin_scaler,2,0.7675438596491229,data_biodeg
+SVM,Sin_scaler,3,0.7402791094066261,data_biodeg
+SVM,Sin_scaler,4,0.7958852741461437,data_biodeg
+SVM,Sin_scaler,5,0.7834967320261439,data_biodeg
+SVM,Sin_scaler,6,0.8232323232323232,data_biodeg
+SVM,Sin_scaler,7,0.7428571428571429,data_biodeg
+SVM,Sin_scaler,8,0.8232124817600179,data_biodeg
+SVM,Sin_scaler,9,0.8356121490449848,data_biodeg
+SVM,Sin_scaler,10,0.7856170598911071,data_biodeg
+SVM,Robust_scaler,1,0.8019925280199253,data_biodeg
+SVM,Robust_scaler,2,0.7799916977999171,data_biodeg
+SVM,Robust_scaler,3,0.7896825396825397,data_biodeg
+SVM,Robust_scaler,4,0.8546807677242461,data_biodeg
+SVM,Robust_scaler,5,0.8224105646989257,data_biodeg
+SVM,Robust_scaler,6,0.7883289124668436,data_biodeg
+SVM,Robust_scaler,7,0.8404093626507245,data_biodeg
+SVM,Robust_scaler,8,0.7428571428571429,data_biodeg
+SVM,Robust_scaler,9,0.7552943560644443,data_biodeg
+SVM,Robust_scaler,10,0.7917753887903141,data_biodeg
+SVM,Standar_scaler,1,0.8818283166109253,data_biodeg
+SVM,Standar_scaler,2,0.8199980021975827,data_biodeg
+SVM,Standar_scaler,3,0.8484477124183006,data_biodeg
+SVM,Standar_scaler,4,0.8738095238095238,data_biodeg
+SVM,Standar_scaler,5,0.8411747078213965,data_biodeg
+SVM,Standar_scaler,6,0.8695111847555923,data_biodeg
+SVM,Standar_scaler,7,0.9013672894269908,data_biodeg
+SVM,Standar_scaler,8,0.8812827628738822,data_biodeg
+SVM,Standar_scaler,9,0.8500000000000001,data_biodeg
+SVM,Standar_scaler,10,0.8106100795755968,data_biodeg
+SVM,Power_transformer,1,0.85578231292517,data_biodeg
+SVM,Power_transformer,2,0.8209459459459459,data_biodeg
+SVM,Power_transformer,3,0.85578231292517,data_biodeg
+SVM,Power_transformer,4,0.86034255599473,data_biodeg
+SVM,Power_transformer,5,0.8173710347623391,data_biodeg
+SVM,Power_transformer,6,0.8774535809018568,data_biodeg
+SVM,Power_transformer,7,0.8855710549258937,data_biodeg
+SVM,Power_transformer,8,0.8912593206296603,data_biodeg
+SVM,Power_transformer,9,0.8651541095890412,data_biodeg
+SVM,Power_transformer,10,0.7977311643835616,data_biodeg
+RF,Sin_scaler,1,0.8818283166109253,data_biodeg
+RF,Sin_scaler,2,0.8581574884199692,data_biodeg
+RF,Sin_scaler,3,0.8459941884599418,data_biodeg
+RF,Sin_scaler,4,0.8835281190690241,data_biodeg
+RF,Sin_scaler,5,0.8388567953785345,data_biodeg
+RF,Sin_scaler,6,0.8912593206296603,data_biodeg
+RF,Sin_scaler,7,0.8453282828282829,data_biodeg
+RF,Sin_scaler,8,0.8674242424242424,data_biodeg
+RF,Sin_scaler,9,0.9013672894269908,data_biodeg
+RF,Sin_scaler,10,0.7883289124668436,data_biodeg
+RF,Robust_scaler,1,0.8818283166109253,data_biodeg
+RF,Robust_scaler,2,0.8581574884199692,data_biodeg
+RF,Robust_scaler,3,0.8459941884599418,data_biodeg
+RF,Robust_scaler,4,0.8835281190690241,data_biodeg
+RF,Robust_scaler,5,0.8388567953785345,data_biodeg
+RF,Robust_scaler,6,0.8912593206296603,data_biodeg
+RF,Robust_scaler,7,0.8453282828282829,data_biodeg
+RF,Robust_scaler,8,0.8674242424242424,data_biodeg
+RF,Robust_scaler,9,0.9013672894269908,data_biodeg
+RF,Robust_scaler,10,0.7883289124668436,data_biodeg
+RF,Standar_scaler,1,0.8818283166109253,data_biodeg
+RF,Standar_scaler,2,0.8581574884199692,data_biodeg
+RF,Standar_scaler,3,0.8459941884599418,data_biodeg
+RF,Standar_scaler,4,0.8933601609657947,data_biodeg
+RF,Standar_scaler,5,0.8388567953785345,data_biodeg
+RF,Standar_scaler,6,0.8912593206296603,data_biodeg
+RF,Standar_scaler,7,0.8453282828282829,data_biodeg
+RF,Standar_scaler,8,0.8674242424242424,data_biodeg
+RF,Standar_scaler,9,0.9244526672833796,data_biodeg
+RF,Standar_scaler,10,0.7883289124668436,data_biodeg
+RF,Power_transformer,1,0.8720321931589538,data_biodeg
+RF,Power_transformer,2,0.8700980392156863,data_biodeg
+RF,Power_transformer,3,0.8581574884199692,data_biodeg
+RF,Power_transformer,4,0.8835281190690241,data_biodeg
+RF,Power_transformer,5,0.8199980021975827,data_biodeg
+RF,Power_transformer,6,0.8695111847555923,data_biodeg
+RF,Power_transformer,7,0.8453282828282829,data_biodeg
+RF,Power_transformer,8,0.8674242424242424,data_biodeg
+RF,Power_transformer,9,0.9244526672833796,data_biodeg
+RF,Power_transformer,10,0.7883289124668436,data_biodeg
+GAUSS,Sin_scaler,1,0.7334770114942528,data_biodeg
+GAUSS,Sin_scaler,2,0.6976827094474154,data_biodeg
+GAUSS,Sin_scaler,3,0.6971428571428572,data_biodeg
+GAUSS,Sin_scaler,4,0.6873156342182891,data_biodeg
+GAUSS,Sin_scaler,5,0.7615834457939721,data_biodeg
+GAUSS,Sin_scaler,6,0.7872144436256449,data_biodeg
+GAUSS,Sin_scaler,7,0.6364795918367347,data_biodeg
+GAUSS,Sin_scaler,8,0.70303804397409,data_biodeg
+GAUSS,Sin_scaler,9,0.7020594965675058,data_biodeg
+GAUSS,Sin_scaler,10,0.7405034324942792,data_biodeg
+GAUSS,Robust_scaler,1,0.7334770114942528,data_biodeg
+GAUSS,Robust_scaler,2,0.6976827094474154,data_biodeg
+GAUSS,Robust_scaler,3,0.6971428571428572,data_biodeg
+GAUSS,Robust_scaler,4,0.6873156342182891,data_biodeg
+GAUSS,Robust_scaler,5,0.7615834457939721,data_biodeg
+GAUSS,Robust_scaler,6,0.7963800904977376,data_biodeg
+GAUSS,Robust_scaler,7,0.6364795918367347,data_biodeg
+GAUSS,Robust_scaler,8,0.70303804397409,data_biodeg
+GAUSS,Robust_scaler,9,0.7020594965675058,data_biodeg
+GAUSS,Robust_scaler,10,0.7405034324942792,data_biodeg
+GAUSS,Standar_scaler,1,0.7068950138257069,data_biodeg
+GAUSS,Standar_scaler,2,0.6697819314641744,data_biodeg
+GAUSS,Standar_scaler,3,0.687985014717688,data_biodeg
+GAUSS,Standar_scaler,4,0.6598930481283423,data_biodeg
+GAUSS,Standar_scaler,5,0.725216769464557,data_biodeg
+GAUSS,Standar_scaler,6,0.7321428571428572,data_biodeg
+GAUSS,Standar_scaler,7,0.6093820887396788,data_biodeg
+GAUSS,Standar_scaler,8,0.6754545454545455,data_biodeg
+GAUSS,Standar_scaler,9,0.6474911532528809,data_biodeg
+GAUSS,Standar_scaler,10,0.7136363636363636,data_biodeg
+GAUSS,Power_transformer,1,0.6509123275478416,data_biodeg
+GAUSS,Power_transformer,2,0.5621408045977012,data_biodeg
+GAUSS,Power_transformer,3,0.511520737327189,data_biodeg
+GAUSS,Power_transformer,4,0.5498328363603506,data_biodeg
+GAUSS,Power_transformer,5,0.7068950138257069,data_biodeg
+GAUSS,Power_transformer,6,0.6666666666666666,data_biodeg
+GAUSS,Power_transformer,7,0.5903275564830777,data_biodeg
+GAUSS,Power_transformer,8,0.6476190476190476,data_biodeg
+GAUSS,Power_transformer,9,0.550914550914551,data_biodeg
+GAUSS,Power_transformer,10,0.6377995642701525,data_biodeg
+KNN,Sin_scaler,1,0.8658880778588808,data_biodeg
+KNN,Sin_scaler,2,0.7867203219315895,data_biodeg
+KNN,Sin_scaler,3,0.8411747078213965,data_biodeg
+KNN,Sin_scaler,4,0.7812382739212007,data_biodeg
+KNN,Sin_scaler,5,0.7743808049535603,data_biodeg
+KNN,Sin_scaler,6,0.8260149130074566,data_biodeg
+KNN,Sin_scaler,7,0.7614814814814814,data_biodeg
+KNN,Sin_scaler,8,0.7319324430479184,data_biodeg
+KNN,Sin_scaler,9,0.7795220477952205,data_biodeg
+KNN,Sin_scaler,10,0.8191306110041544,data_biodeg
+KNN,Robust_scaler,1,0.8131609870740306,data_biodeg
+KNN,Robust_scaler,2,0.7833576642335767,data_biodeg
+KNN,Robust_scaler,3,0.745069745069745,data_biodeg
+KNN,Robust_scaler,4,0.8580176042862611,data_biodeg
+KNN,Robust_scaler,5,0.788141239173884,data_biodeg
+KNN,Robust_scaler,6,0.8616881142972945,data_biodeg
+KNN,Robust_scaler,7,0.784688995215311,data_biodeg
+KNN,Robust_scaler,8,0.7960372960372961,data_biodeg
+KNN,Robust_scaler,9,0.7641831852358167,data_biodeg
+KNN,Robust_scaler,10,0.7607705053852527,data_biodeg
+KNN,Standar_scaler,1,0.8754406580493537,data_biodeg
+KNN,Standar_scaler,2,0.8359133126934984,data_biodeg
+KNN,Standar_scaler,3,0.8411747078213965,data_biodeg
+KNN,Standar_scaler,4,0.8754406580493537,data_biodeg
+KNN,Standar_scaler,5,0.817451205510907,data_biodeg
+KNN,Standar_scaler,6,0.8731884057971014,data_biodeg
+KNN,Standar_scaler,7,0.8845115488451154,data_biodeg
+KNN,Standar_scaler,8,0.8011363636363636,data_biodeg
+KNN,Standar_scaler,9,0.8404093626507245,data_biodeg
+KNN,Standar_scaler,10,0.7978518593575843,data_biodeg
+KNN,Power_transformer,1,0.9047048246928379,data_biodeg
+KNN,Power_transformer,2,0.7834967320261439,data_biodeg
+KNN,Power_transformer,3,0.8145136387030365,data_biodeg
+KNN,Power_transformer,4,0.8641963141815314,data_biodeg
+KNN,Power_transformer,5,0.7924010967489228,data_biodeg
+KNN,Power_transformer,6,0.9042456175904346,data_biodeg
+KNN,Power_transformer,7,0.8097826086956521,data_biodeg
+KNN,Power_transformer,8,0.8714285714285714,data_biodeg
+KNN,Power_transformer,9,0.8453282828282829,data_biodeg
+KNN,Power_transformer,10,0.8136937689176496,data_biodeg
